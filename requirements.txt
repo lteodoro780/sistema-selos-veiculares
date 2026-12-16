@@ -6,7 +6,7 @@ waitress==3.0.2
 whitenoise==6.12.0
 python-dotenv==1.2.3
 asgiref==3.12.1
-sqlparse==0.6.0
+sqlparse==0.6.1
 charset-normalizer==3.5.1
 tzdata==2026.4
 colorama==0.4.6; platform_system == "Windows"
