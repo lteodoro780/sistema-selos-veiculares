@@ -8,5 +8,5 @@ python-dotenv==1.2.3
 asgiref==3.12.1
 sqlparse==0.6.0
 charset-normalizer==3.5.1
-tzdata==2026.4
+tzdata==2026.6
 colorama==0.4.6; platform_system == "Windows"
