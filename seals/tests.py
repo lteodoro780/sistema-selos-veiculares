@@ -38,6 +38,10 @@ class SealFlowTests(TestCase):
         self.assertEqual(qr["Content-Type"], "image/png")
         self.assertEqual(pdf.status_code, 200)
         self.assertEqual(pdf["Content-Type"], "application/pdf")
+        self.assertTrue(pdf.content.startswith(b"%PDF-"))
+        self.assertTrue(pdf.content.rstrip().endswith(b"%%EOF"))
+        self.assertIn(b"/Type /Page", pdf.content)
+        self.assertIn(self.seal.numero_serial, pdf["Content-Disposition"])
 
     def test_staff_can_open_imported_vehicle_qr(self):
         self.client.login(username="admin", password="SenhaForte123!")
